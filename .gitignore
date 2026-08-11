@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build outputs
+.next/
+out/
+.turbo/
+
+# misc
+.DS_Store
+*.log
+.env*
